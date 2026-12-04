@@ -1,0 +1,21 @@
+{
+  "releaseFolder": "versions/K2000-Update-2",
+  "id": "rel-k2000-update-2",
+  "code": "K2000 (Update 2)",
+  "displayLabel": "K2000 (Update 2) • Bản chính thức đang cập nhật",
+  "versionTag": "4.0",
+  "channel": "official",
+  "stabilityTier": "official_v3_0",
+  "releaseDate": "04/12/2026 · 04:15",
+  "title": "K2000 (Update 2) • Phiên bản 4.0 — Windows 10 Sáng Giữa, Google Meet Tin Cậy, Tuần 11 (Vòng 11 → 12), Segoe UI & Thời Gian Hoạt Động Web",
+  "isolatedFrom": ["K1846 (BETA)", "K2000 (Update 1)"],
+  "recommendedGitBranch": "main",
+  "recommendedGitTag": "v4.0-K2000-Update-2",
+  "highlights": [
+    "Logo Windows 10 Startup sáng rõ & luồng hào quang tỏa ngay ở giữa",
+    "Giao diện Google Meet thiết kế giống Google Meet thật + Cam kết tin cậy & sảnh kiểm tra Camera/Mic",
+    "Cập nhật Tuần 11 hiện tại & Vòng đang ngắm là Vòng 11 → đang chuyển sang Vòng 12",
+    "Đồng hồ đếm thời gian trang web đã hoạt động thực tế tính từ 14/11/2026 (K1183)",
+    "Sử dụng bộ font Segoe UI đồng bộ toàn trang"
+  ]
+}
