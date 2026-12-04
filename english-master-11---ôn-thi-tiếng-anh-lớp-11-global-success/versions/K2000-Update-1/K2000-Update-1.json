@@ -1,0 +1,21 @@
+{
+  "releaseFolder": "versions/K2000-Update-1",
+  "id": "rel-k2000-update-1",
+  "code": "K2000 (Update 1)",
+  "displayLabel": "K2000 (Update 1) • Bản chính thức đang cập nhật",
+  "versionTag": "4.0",
+  "channel": "official",
+  "stabilityTier": "official_v3_0",
+  "releaseDate": "03/12/2026 · 05:30",
+  "title": "K2000 (Update 1) • Phiên bản 4.0 — Bản chính thức đang cập nhật",
+  "isolatedFrom": "K1846 (BETA)",
+  "recommendedGitBranch": "main",
+  "recommendedGitTag": "v4.0-K2000-Update-1",
+  "highlights": [
+    "Lịch sử giáo viên vi phạm đạo đức đọc nguyên bản từ file Word (.docx)",
+    "Lịch sử điểm Tiếng Anh thực tế + biểu đồ tiến bộ + RBAC cho doanminhquan247hvb@gmail.com",
+    "Lịch mở khóa tháng 12/2026 - 01/2027 (K2000)",
+    "Bảng tính điểm Thử thách số Mùa 3 Phần 2 (12 thầy cô)",
+    "10 câu Word Form mới dạng Lớp 9 + Lớp 12 Global Success"
+  ]
+}

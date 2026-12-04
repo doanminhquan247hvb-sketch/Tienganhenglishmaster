@@ -1,0 +1,19 @@
+{
+  "releaseFolder": "versions/K1846-BETA",
+  "id": "rel-k1846-beta",
+  "code": "K1846",
+  "displayLabel": "K1846 (BETA)",
+  "versionTag": "3.7",
+  "channel": "beta",
+  "stabilityTier": "beta_stable",
+  "releaseDate": "28/11/2026 · 17:40",
+  "title": "K1846 (BETA • Phiên bản 3.7) — Hệ Thống Độ Hiếm Chủ Đề & Chuyên Đề Trọng Tâm",
+  "isolatedFrom": "K2000 (Update 1)",
+  "recommendedGitBranch": "archive/K1846-BETA",
+  "recommendedGitTag": "v3.7-K1846-BETA",
+  "highlights": [
+    "Hệ thống độ hiếm 7 cấp cho Chủ đề & Chuyên đề trọng tâm (Trắng -> Xanh lá -> Xanh dương -> Tím -> Vàng -> Đỏ -> Xanh dương + Tím)",
+    "Nút tải trực tiếp file dữ liệu (.docx / .json / .csv) trên đề Ôn Tập Unit 4",
+    "Tự động ẩn hiệu ứng độ hiếm khi hạ cấp xuống các bản cũ hơn (K1834, K1800...)"
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "TEST-MEET-15": {
+    "roomCode": "TEST-MEET-15",
+    "topic": "Hỏi thăm người thân & Luyện nghe nói Tiếng Anh",
+    "mode": "hoi_tham",
+    "hostAccountKey": "ADMIN",
+    "hostName": "ADMIN",
+    "hostTier": "thuong",
+    "maxDailySeconds": 900,
+    "usedSecondsToday": 900,
+    "status": "ended_quota",
+    "participants": [
+      {
+        "participantId": "host-TEST-MEET-15",
+        "accountKey": "ADMIN",
+        "displayName": "ADMIN",
+        "role": "host",
+        "micOn": false,
+        "isSpeaking": false,
+        "kickedOut": true,
+        "joinedAt": 1795940269894,
+        "lastSeenAt": 1795940269894
+      }
+    ],
+    "messages": [
+      {
+        "id": "sys-open-1795940269894",
+        "senderName": "Google Meet Hỏi Thăm",
+        "senderRole": "system",
+        "kind": "system",
+        "textVi": "Phòng TEST-MEET-15 đã mở (15 phút/ngày • Gói Tiêu chuẩn). Bấm \"Mời người thân\" để gửi link vào nghe nói cùng bạn!",
+        "timestamp": 1795940269894
+      },
+      {
+        "id": "sys-kick-1795940269918",
+        "senderName": "Hệ thống Google Meet",
+        "senderRole": "system",
+        "kind": "system",
+        "textVi": "Đã hết thời lượng 15 phút/ngày! Tất cả người nói đã tự động bị văng ra khỏi phòng Google Meet.",
+        "timestamp": 1795940269918
+      }
+    ],
+    "createdAt": 1795940269894,
+    "updatedAt": 1795940269918,
+    "endedReason": "Đã hết thời lượng 15 phút/ngày! Tất cả người nói đã tự động bị văng ra khỏi phòng Google Meet."
+  }
+}
